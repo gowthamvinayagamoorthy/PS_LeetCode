@@ -21,8 +21,7 @@ class Solution:
                     q.append(node.left)
                 if node.right:
                     q.append(node.right)
-                    
-                
+                        
             if sd:
                 res.append(l[::-1])
                 sd=False
