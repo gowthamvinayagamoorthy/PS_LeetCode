@@ -26,6 +26,7 @@
 | [0344-reverse-string](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -58,6 +59,7 @@
 | [3863-minimum-operations-to-sort-a-string](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
