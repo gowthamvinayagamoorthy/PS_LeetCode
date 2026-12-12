@@ -65,6 +65,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0036-valid-sudoku](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0036-valid-sudoku) |
 | [0126-word-ladder-ii](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0141-linked-list-cycle) |
@@ -120,6 +121,7 @@
 | [0014-longest-common-prefix](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0027-remove-element) |
+| [0036-valid-sudoku](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0045-jump-game-ii) |
@@ -177,6 +179,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0200-number-of-islands](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0200-number-of-islands) |
