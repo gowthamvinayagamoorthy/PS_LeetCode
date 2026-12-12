@@ -7,9 +7,10 @@ class Solution:
 
         for i in range(9):
             for j in range(9):
-                if bo[i][j]!=".":
+                k=bo[i][j]
+                if k!=".":
                     bx=(i//3)*3+(j//3)
-                    k=bo[i][j]
+                    
                     if k in r[i]:
                         return False
                     if k in c[j]:
