@@ -25,6 +25,7 @@
 | [0189-rotate-array](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## String
@@ -52,6 +53,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2409-count-days-spent-together) |
@@ -170,6 +172,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1672-richest-customer-wealth](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1905-count-sub-islands](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1905-count-sub-islands) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
