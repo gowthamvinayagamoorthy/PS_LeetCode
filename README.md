@@ -100,6 +100,7 @@
 | [0062-unique-paths](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0365-water-and-jug-problem) |
 | [0415-add-strings](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0415-add-strings) |
 | [0523-continuous-subarray-sum](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0523-continuous-subarray-sum) |
@@ -531,4 +532,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
