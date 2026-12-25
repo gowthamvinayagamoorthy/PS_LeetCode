@@ -104,6 +104,7 @@
 | [0365-water-and-jug-problem](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0365-water-and-jug-problem) |
 | [0415-add-strings](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0415-add-strings) |
 | [0523-continuous-subarray-sum](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0523-continuous-subarray-sum) |
+| [0672-bulb-switcher-ii](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
@@ -287,6 +288,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0980-unique-paths-iii](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0980-unique-paths-iii) |
@@ -346,6 +348,7 @@
 | [0365-water-and-jug-problem](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0365-water-and-jug-problem) |
 | [0542-01-matrix](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0733-flood-fill) |
 | [0752-open-the-lock](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0752-open-the-lock) |
 | [0773-sliding-puzzle](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0773-sliding-puzzle) |
@@ -380,6 +383,7 @@
 | [0200-number-of-islands](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0200-number-of-islands) |
 | [0365-water-and-jug-problem](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0365-water-and-jug-problem) |
 | [0547-number-of-provinces](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0733-flood-fill) |
 | [1036-escape-a-large-maze](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1036-escape-a-large-maze) |
 | [1905-count-sub-islands](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/1905-count-sub-islands) |
