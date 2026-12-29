@@ -190,6 +190,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -267,6 +268,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Trie
 |  |
@@ -297,6 +299,7 @@
 | [0847-shortest-path-visiting-all-nodes](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0980-unique-paths-iii](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0980-unique-paths-iii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Simulation
@@ -409,11 +412,13 @@
 | ------- |
 | [0547-number-of-provinces](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0547-number-of-provinces) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Bitmask
 |  |
 | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -546,4 +551,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/0319-bulb-switcher) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gowthamvinayagamoorthy/PS_LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
